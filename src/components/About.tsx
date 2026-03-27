@@ -89,7 +89,7 @@ export default function About() {
             */}
             <div className="absolute inset-0 bg-gradient-to-tr from-cyan-500/20 to-transparent z-10 mix-blend-overlay"></div>
 <img 
-  src="/id.jfif" 
+  src="/id.jpeg" 
   alt="Ahmad Akhtar"
   className="object-cover w-full h-full transition-all duration-500" 
 />
